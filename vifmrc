@@ -196,9 +196,7 @@ filetype *.xls,*.xlsx,*.ods,*.csv
 " Video
 filextype <video/*>,*.mp4,*.mkv,*.avi,*.mov,*.webm,*.flv,*.wmv,*.m4v
         \ {Reproducir con mpv}
-        \ mpv %f %i &,
-        \ {Reproducir con Totem}
-        \ totem %f &
+        \ mpv --loop-file=inf --script-opts=osc-visibility=always %f %i &
 
 " ------------------------------------------------------------------------------
 " Image Preview with vifmrc
