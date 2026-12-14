@@ -122,6 +122,15 @@ nnoremap <a-i> :sync<cr>
 " Open directory under cursor in the other pane
 nnoremap <a-o> :sync %c<cr>
 
+" Copiar nombre completo del archivo bajo el cursor al portapapeles
+nnoremap yn :!printf '%%s' %c | xclip -selection clipboard %i<cr>:echo expand('%"c') "copiado al portapapeles"<cr>
+
+" Copiar ruta completa del directorio actual al portapapeles (sin el nombre del archivo)
+" nnoremap yd :!printf '%%s' %d | xclip -selection clipboard %i<cr>:echo expand('%"d') "copiado al portapapeles"<cr>
+
+" Copiar ruta completa del archivo bajo el cursor
+nnoremap yd :!printf '%%s' %c:p:~ | xclip -selection clipboard %i<cr>:echo expand('%"c:p:~') "copiado al portapapeles"<cr>
+
 " Swap panes
 " nnoremap <c-u> <c-w>x
 
