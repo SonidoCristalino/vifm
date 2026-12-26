@@ -96,10 +96,10 @@ nnoremap gS :cd ~/.config/scripts/<cr>
 nnoremap gp :cd ~/Public<cr>
 
 " Mappings for faster renaming
-nnoremap I cw<c-a>
-nnoremap C cw<c-u>
 nnoremap A cW
-nnoremap O cw
+nnoremap I cw
+nnoremap O cw<c-a>
+nnoremap C cw<c-u>
 
 " Open console/terminal in current directory
 "nnoremap ,t :!xterm &<cr>
